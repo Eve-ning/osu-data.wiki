@@ -1,5 +1,3 @@
-# Pull `.osu` files given MySQL query
-
 > Explanation of code is writted in a quote.
 
 Quick Example: 
@@ -20,7 +18,7 @@ We break it down into a few steps
 3) Pipe MySQL Query to a for loop
 4) For each, copy from Docker
 
-## Connect to MySQL Container
+# Connect to MySQL Container
 
 If you haven't start up the Docker Containers:
 - `osu.mysql`
@@ -46,7 +44,7 @@ By default the password is `p@ssw0rd1`.
 
 Switch to the `osu` database `USE osu;` and create your query.
 
-## Run the query from host
+# Run the query from host
 
 Once you designed the query, you can run it from the host, without connecting to the container.
 This is because we've exposed the MySQL database on port 3307 (default)
@@ -87,7 +85,7 @@ returns
 +--------+
 ```
 
-## Pipe to a for loop
+# Pipe to a for loop
 
 We use our example to illustrate
 
@@ -117,7 +115,7 @@ returns
 204361.osu
 ```
 
-## Copy from Docker
+# Copy from Docker
 
 Finally, we copy these files from Docker.
 
